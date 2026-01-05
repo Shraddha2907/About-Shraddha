@@ -57,7 +57,7 @@ I have interned with **DRDO**, **Adler Consultants**, and **Infosys Springboard*
 
 ---
 
-### 📄 Adler Consultant – Trainee AI Engineer  
+### 📄 Adler Consultants – Trainee AI Engineer  
 **Smart-Doc Semantic Search (NLP)**  
 - Evaluated NLP pipelines using **TF-IDF & embeddings**
 - Improved document retrieval time by **30%**
