@@ -3,7 +3,6 @@
 🎓 **Artificial Intelligence & Data Science Engineer**  
 🔐 Honours in **Cyber Security**  
 🚀 AI | Machine Learning | Deep Learning
-🇮🇳 India  
 
 ---
 
