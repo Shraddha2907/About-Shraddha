@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Shraddha Prakashmore  
+# 👋 Hi, I'm Shraddha More  
 
 🎓 **Artificial Intelligence & Data Science Engineer**  
 🔐 Honours in **Cyber Security**  
